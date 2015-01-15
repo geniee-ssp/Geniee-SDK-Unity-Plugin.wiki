@@ -29,6 +29,7 @@ http://japan.unity3d.com/unity/download/
   2. `gnadsdk-plugin-aladdin.unitypackage` ファイルを選択します。
   3. Assets->Plugins->GNAdManager の中に 青丸アイコンの `GNAdManager`を選択します。
   4. それをHierarchyの中にドラックランドドロップします。(Main Cameraがあるところ）
+![image](images/unity-admanager.png)
 
 ## Pluginパラメータを設定します。
 
