@@ -13,7 +13,7 @@ Geniee SDK Unity Plugin をプロジェクトにインストール必要です�
 1. XCodeプロジェクトを作成します。
   - File -> Build Settings -> iOS -> Build で Xcodeのファイルを生成します。
   - Player Settingの SDK Version を選択すると、実機向けかiPhoneシミュレーター向けのファイルを
-    出力するかを選択できます（両方に対応したプロジェクトは出力できない様です）
+    出力するかを選択できます。（両方に対応したプロジェクトは出力できない様です）
 
 2. 必要なフレームワークを追加します。  
 必要なフレームワークが、アプリケーションプロジェクトに追加されていることを確認します。
@@ -25,11 +25,11 @@ Geniee SDK Unity Plugin をプロジェクトにインストール必要です�
     - `libxml2.dylib`
     - `SystemConfiguration.framework`
     
-この時点で正しく設定できていれば、実行時に広告が表示されます。
-
 3. ネット接続確認ライブラリReachabilityを追加します。
     1. Reachabilityが既にプロジェクト、他ライブラリに含まれている場合、追加必要ない。追加するとコンパイル競合が発生します。
     2. Reachability未利用した場合は、Libs/ios下のReachabilityの「`Reachability.h`」と「`Reachability.m`」をプロジェクトに追加します。
+
+この時点で正しく設定できていれば、実行時に広告が表示されます。
 
 ## Androidプロジェクトの出力
 
