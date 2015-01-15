@@ -26,8 +26,8 @@ http://japan.unity3d.com/unity/download/
 
 2. Pluginをインポートします。
   1. Assets -> Import Package -> Custom Package を選択します。
-  2. gnadsdk-plugin-aladdin.unitypackage ファイルを選択します。
-  3. Assets->Plugins->GNAdManager の中に 青丸アイコンの GNAdManagerを選択します。
+  2. `gnadsdk-plugin-aladdin.unitypackage` ファイルを選択します。
+  3. Assets->Plugins->GNAdManager の中に 青丸アイコンの `GNAdManager`を選択します。
   4. それをHierarchyの中にドラックランドドロップします。(Main Cameraがあるところ）
 
 ## Pluginパラメータを設定します。
