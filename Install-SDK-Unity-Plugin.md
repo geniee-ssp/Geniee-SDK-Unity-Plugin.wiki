@@ -31,8 +31,9 @@ http://japan.unity3d.com/unity/download/
   　それをHierarchyの中にドラックランドドロップします(Main Cameraがあるところ）。
 
 ## Pluginパラメータを設定します。
-  - Hierarchyの中のGNAdManagerを選択します。
-  - 画面右の方のInspectorペインの下の方に下記パラメータを設定します。
-    - AppIDの項目にSSPから発行した APP ID を設定します。
-    - Ad Sizeの項目に配信バナーのサイズを設定します。
-    - Debugログ情報を出力する場合、Log Priorityの項目にInfoを設定します。
+
+1. Hierarchyの中のGNAdManagerを選択します。
+2. 画面右の方のInspectorペインの下の方に下記パラメータを設定します。
+  - AppIDの項目にSSPから発行した APP ID を設定します。
+  - Ad Sizeの項目に配信バナーのサイズを設定します。
+  - Debugログ情報を出力する場合、Log Priorityの項目にInfoを設定します。
