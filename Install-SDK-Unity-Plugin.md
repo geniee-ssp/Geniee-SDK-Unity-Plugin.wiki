@@ -30,7 +30,7 @@ http://japan.unity3d.com/unity/download/
   - Assets->Plugins->GNAdManager の中に 青丸アイコンの GNAdManagerというファイルがあるので、
   　それをHierarchyの中にドラックランドドロップします(Main Cameraがあるところ）。
 
-3. Pluginパラメータを設定します。
+## Pluginパラメータを設定します。
   - Hierarchyの中のGNAdManagerを選択します。
   - 画面右の方のInspectorペインの下の方に下記パラメータを設定します。
     - AppIDの項目にSSPから発行した APP ID を設定します。
