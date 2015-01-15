@@ -27,7 +27,7 @@ Geniee SDK Unity Plugin をプロジェクトにインストール必要です�
     
 3. ネット接続確認ライブラリReachabilityを追加します。
     1. Reachabilityが既にプロジェクト、他ライブラリに含まれている場合、追加必要ない。追加するとコンパイル競合が発生します。
-    2. Reachability未利用した場合は、Libs/ios下のReachabilityの「`Reachability.h`」と「`Reachability.m`」をプロジェクトに追加します。
+    2. Reachability未利用した場合は、GenieeUnityPlugin/Libs/ios下のReachabilityの「`Reachability.h`」と「`Reachability.m`」をプロジェクトに追加します。
 
 この時点で正しく設定できていれば、実行時に広告が表示されます。
 
@@ -39,9 +39,9 @@ Geniee SDK Unity Plugin をプロジェクトにインストール必要です�
     チェックをはずすと、apkファイルが生成されます。
     
 2. プロジェクトにGoogle Play Services SDKを追加します。
-  - libs フォルダに Libs/android/ jar ファイルをコピーします。
+  - libs フォルダに GenieeUnityPlugin/Libs/android/ jar ファイルをコピーします。
     - `google-play-services.jar`
-  - values フォルダに  `Libs/android/version.xml` をコピーします。
+  - values フォルダに  `GenieeUnityPlugin/Libs/android/version.xml` をコピーします。
 
 3. SDKが使用する Google Play Services SDK 情報を記述します。
     - マニフェストファイルの`<application>`に記述します。
