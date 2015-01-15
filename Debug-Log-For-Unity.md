@@ -6,7 +6,7 @@ SDK 導入トラブルの解析には、Debugログ出力することで、原�
 ## Debugログ出力の設定
 
 1. SDK PluginのInspector設定Tabを選択します。
-2. GNAd Manager(Script)のLog Priorityに`None`を選択します。
+2. GNAd Manager(Script)のLog Priorityに`INFO`を選択します。
 
 ## ログ出力フラグの設定一覧
 
