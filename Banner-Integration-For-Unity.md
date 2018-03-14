@@ -30,7 +30,7 @@ Geniee SDK Unity Plugin をプロジェクトにインストール必要です�
     2. Reachability未利用した場合は、GenieeUnityPlugin/Libs/ios下のReachabilityの「`Reachability.h`」と「`Reachability.m`」をプロジェクトに追加します。
 
 4. 非ARC設定を追加します
-1. TARGETS -> Build Phases -> Compile Sources内にあるGNAdViewUnityController.mmに `-fno-objc-arc` オプションを付与します。
+  - TARGETS -> Build Phases -> Compile Sources内にあるGNAdViewUnityController.mmに `-fno-objc-arc` オプションを付与します。
 
 この時点で正しく設定できていれば、実行時に広告が表示されます。
 
