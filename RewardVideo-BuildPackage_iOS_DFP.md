@@ -141,16 +141,13 @@ YESに設定してください。
 * CAReward, AMoAdはCocoapods未対応となっておりますので、導入は下記の手動で導入を参照ください。
 
 ### 4.GoogleMobileAdsの競合を解消する
-1. 以下ファイルから```-framework "GoogleMobileAds"```を削除する
+1. xcodeプロジェクトの以下ファイルから```-framework "GoogleMobileAds"```を削除する
 
-```
-Pods-Unity-iPhone.release.xcconfig
-Pods-Unity-iPhone.releaseforprofiling
-Pods-Unity-iPhone.releaseforrunning.xcconfig
-Pods-Unity-iPhone.debug.xcconfig
-```
-
-
+* Pods
+    * Pods-Unity-iPhone.release.xcconfig
+    * Pods-Unity-iPhone.releaseforprofiling
+    * Pods-Unity-iPhone.releaseforrunning.xcconfig
+    * Pods-Unity-iPhone.debug.xcconfig
 
 ### 5.手動で導入する（非推奨）
 
