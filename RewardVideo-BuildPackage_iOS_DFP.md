@@ -140,8 +140,19 @@ YESに設定してください。
 #### Cocoapodsでの導入は以上になります。
 * CAReward, AMoAdはCocoapods未対応となっておりますので、導入は下記の手動で導入を参照ください。
 
+### 4.GoogleMobileAdsの競合を解消する
+1. 以下ファイルから```-framework "GoogleMobileAds"```を削除する
 
-### 4.手動で導入する（非推奨）
+```
+Pods-Unity-iPhone.release.xcconfig
+Pods-Unity-iPhone.releaseforprofiling
+Pods-Unity-iPhone.releaseforrunning.xcconfig
+Pods-Unity-iPhone.debug.xcconfig
+```
+
+
+
+### 5.手動で導入する（非推奨）
 
 [[動画リワード広告(手動導入マニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
 
