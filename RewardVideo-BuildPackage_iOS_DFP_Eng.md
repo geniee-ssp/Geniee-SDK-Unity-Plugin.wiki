@@ -146,7 +146,7 @@ Please set it to YES.
     * Pods-Unity-iPhone.releaseforrunning.xcconfig
     * Pods-Unity-iPhone.debug.xcconfig
 
-### 4. Introduce manually (Deprecated)
+### 5. Introduce manually (Deprecated)
 
 [[RewardVideo advertisement (manual installation manual)|RewardVideo-BuildPackage_not_use_cocoapods_iOS_Eng]]
 
