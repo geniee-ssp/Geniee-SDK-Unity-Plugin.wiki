@@ -137,6 +137,15 @@ Please set it to YES.
 #### The introduction with Cocoapods is over.
 * CAReward, AMoAd is not compatible with Cocoapods, so please refer to the manual introduction below for introduction.
 
+### 4. To resolve the conflict of GoogleMobileAds
+1. Delete the `` `-framework" GoogleMobileAds "` `` from the following file in the xcode project
+
+* Pods
+    * Pods-Unity-iPhone.release.xcconfig
+    * Pods-Unity-iPhone.releaseforprofiling
+    * Pods-Unity-iPhone.releaseforrunning.xcconfig
+    * Pods-Unity-iPhone.debug.xcconfig
+
 ### 4. Introduce manually (Deprecated)
 
 [[RewardVideo advertisement (manual installation manual)|RewardVideo-BuildPackage_not_use_cocoapods_iOS_Eng]]
