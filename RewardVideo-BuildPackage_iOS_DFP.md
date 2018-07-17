@@ -37,7 +37,7 @@
 
     <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
 
-    <iosPod name="Geniee-iOS-SDK" version="~> 3.1.0" />
+    <iosPod name="Geniee-iOS-SDK" />
 
     <iosPod name="Geniee-DFP-Mediation-Adapter" version="~> 3.1.0" />
 
