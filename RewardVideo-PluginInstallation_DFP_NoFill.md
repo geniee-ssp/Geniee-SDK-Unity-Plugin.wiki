@@ -268,13 +268,13 @@ void ShowRewardVideoAd()
 }
 ```
 
-## 8. 広告の事前呼び出しについて
+## 9. 広告の事前呼び出しについて
 
 広告表示後、事前に次の広告をロードしたい場合の注意点
 
 報酬付与イベント(OnAdRewarded)内ではなく、広告クローズイベント(OnAdClosed)内へLoadAd(zoneId);を実装してください。
 
-## 9. Androidパッケージ名について
+## 10. Androidパッケージ名について
 Assets/Plugins/Android/AndroidManifest.xml内のpackage名は適宜修正ください。
 
 ```
