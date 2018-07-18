@@ -20,7 +20,7 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
 ## 2. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。
 1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
-1. Distフォルダの`GNSAdSDKDfpUnityPlugin-X.X.X.unitypackage`ファイルを選択します。
+1. reward_dfp側のDistフォルダの`GNSAdSDKDfpUnityPlugin-X.X.X.unitypackage`ファイルを選択します。
 1. 以下ファイルのチェックボックスがオンになっていることを確認して、`Import` をクリックします。
 
 
@@ -69,7 +69,6 @@ void RegistRewardVideoAdEventHandler()
 public void HandleRewardBasedVideoLoaded(object sender, EventArgs args)
 {
     MonoBehaviour.print("HandleRewardBasedVideoLoaded event received");
-
 }
 public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
 {
