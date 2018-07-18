@@ -7,15 +7,14 @@
 1. Plugin APIを使用し、動画リワード広告のイベントを登録
 1. DPF広告取得失敗時のGeniee動画リワード広告のロード
 1. DPF広告取得失敗時のGeniee動画リワードインスタンス破棄処理を追加
-1. 動画リワード広告のロード
 1. 動画リワード広告の表示
 1. 広告の事前呼び出しについて
 1. Androidパッケージ名について
 
-## DFP動画リワードメディエーション広告SDK Unity Pluginを導入する 
+## 1. DFP動画リワードメディエーション広告SDK Unity Pluginを導入する 
 [[DFP動画リワードメディエーション広告SDK Unity Pluginの導入|RewardVideo-PluginInstallation_DFP]]
 
-## 1. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
+## 2. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。
 1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
 1. reward側のDistフォルダの`GNSAdSDKUnityPlugin-X.X.X.unitypackage`ファイルを選択します。(No fill対応は2.1.0以降)
@@ -46,7 +45,7 @@
             * GNSURewardVideoAd.m
             * GNSUTypes.h
 
-## 2. ImportしたUnity プラグインのライフサイクルActivityを書き換える
+## 3. ImportしたUnity プラグインのライフサイクルActivityを書き換える
 NoFill対応のExtendsDfpNoFillUnityPlayerActivityクラスに切り替えます。
 
 Assets/GNSAdSDK/Platforms/Android/Utils.cs
@@ -56,7 +55,7 @@ Assets/GNSAdSDK/Platforms/Android/Utils.cs
 + public static string LifecycleListenerClassName = "jp.co.geniee.utgnsrewardvideo.ExtendsDfpNoFillUnityPlayerActivity$LifecycleListener";
 ```
 
-## 3. AndroidManifest.xmlの修正
+## 4. AndroidManifest.xmlの修正
 ライフサイクル情報を`ExtendsDfpNoFillUnityPlayerActivity`へ渡すようにします。
 
 Assets/Plugins/Android/AndroidManifest.xml
@@ -86,7 +85,7 @@ Assets/Plugins/Android/AndroidManifest.xml
 ```
 
 
-## 4. Plugin APIを使用し、動画リワード広告のイベントを登録
+## 5. Plugin APIを使用し、動画リワード広告のイベントを登録
 以下は、動画リワード広告を作成してイベントを登録するために必要なコードです。
 イベントを登録する際は、動画のロードをする前に登録処理を完了させてください。
 
@@ -206,7 +205,7 @@ public class VideoRewardFailedData : EventArgs
 }
 ```
 
-## 5. DPF広告取得失敗時のGeniee動画リワード広告のロード
+## 6. DPF広告取得失敗時のGeniee動画リワード広告のロード
 DFPの取得失敗`HandleRewardBasedVideoFailedToLoad`のイベント内に以下を追加してください。
 ```
     public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
@@ -226,7 +225,7 @@ DFPの取得失敗`HandleRewardBasedVideoFailedToLoad`のイベント内に以�
 ```
 * RewardVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
 
-## 6. DPF広告取得失敗時のGeniee動画リワードインスタンス破棄処理を追加
+## 7. DPF広告取得失敗時のGeniee動画リワードインスタンス破棄処理を追加
 Androidの場合OnDestroy時に破棄処理を行うため、下記のようにApplication.Quitのコールバックを設定してください。
 ※ iOSのみ作成する場合は、必須ではありません。
 ```
@@ -241,7 +240,7 @@ void OnApplicationQuit()
 ```
 
 
-## 7. 動画リワード広告の表示
+## 8. 動画リワード広告の表示
 以下は、動画リワード広告の表示に必要なコードです。DFP動画リワードに失敗した際に、
 ジーニー動画リワードのロードが完了されていると`ShowAd()`の呼び出しが可能となります。
 ```
