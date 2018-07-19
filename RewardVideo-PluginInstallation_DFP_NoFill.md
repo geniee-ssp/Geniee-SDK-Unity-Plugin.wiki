@@ -45,7 +45,7 @@
             * GNSURewardVideoAd.m
             * GNSUTypes.h
 
-## 3. ImportしたUnity プラグインのライフサイクルActivityを書き換える
+## 3. ImportしたUnity プラグインと連携するActivityを書き換える
 NoFill対応のExtendsDfpNoFillUnityPlayerActivityクラスに切り替えます。
 
 Assets/GNSAdSDK/Platforms/Android/Utils.cs
@@ -56,7 +56,7 @@ Assets/GNSAdSDK/Platforms/Android/Utils.cs
 ```
 
 ## 4. AndroidManifest.xmlの修正
-ライフサイクル情報を`ExtendsDfpNoFillUnityPlayerActivity`へ渡すようにします。
+ライフサイクル情報を`ExtendsDfpNoFillUnityPlayerActivity`へ渡すように書き換えます。
 
 Assets/Plugins/Android/AndroidManifest.xml
 
