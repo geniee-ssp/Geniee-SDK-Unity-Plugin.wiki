@@ -114,18 +114,18 @@ void RegistRewardVideoAdEventHandler()
         rewardVideoAd.OnAdLoaded += (object sender, System.EventArgs args) => {
             // processing of when the video Rewards ad load has been completed
         };
-        rewardVideoAd.OnAdStarted + = (object sender, VideoRewardData args) => {
+        rewardVideoAd.OnAdStarted += (object sender, VideoRewardData args) => {
             // processing of when the video Rewards ad was played
             // ※ only to iOS, properties are all passed instance of an empty VideoRewardData in args.
         };
-        rewardVideoAd.OnAdRewarded + = (object sender, VideoRewardData args) => {
+        rewardVideoAd.OnAdRewarded += (object sender, VideoRewardData args) => {
             // processing of when the reward has been granted to the user
         };
-        rewardVideoAd.OnAdClosed + = (object sender, VideoRewardData args) => {
+        rewardVideoAd.OnAdClosed += (object sender, VideoRewardData args) => {
             // processing of when the video Rewards ad is closed
             // ※ only to iOS, properties are all passed instance of an empty VideoRewardData in args.
         };
-        rewardVideoAd.OnAdFailedToLoad + = (object sender, VideoRewardFailedData args) => {
+        rewardVideoAd.OnAdFailedToLoad += (object sender, VideoRewardFailedData args) => {
             // processing of when the video Rewards ad load has failed
         }; 
         // Get singleton reward based video ad reference.
