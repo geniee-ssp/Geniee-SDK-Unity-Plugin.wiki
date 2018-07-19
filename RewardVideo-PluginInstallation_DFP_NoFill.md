@@ -5,8 +5,8 @@
 1. ImportしたUnity プラグインのライフサイクルActivityを書き換える
 1. AndroidManifest.xmlの修正
 1. Plugin APIを使用し、動画リワード広告のイベントを登録
-1. DPF広告取得失敗時のGeniee動画リワード広告のロード
-1. DPF広告取得失敗時のGeniee動画リワードインスタンス破棄処理を追加
+1. DPF広告取得失敗時の動画リワード広告のロード
+1. DPF広告取得失敗時の動画リワードインスタンス破棄処理を追加
 1. 動画リワード広告の表示
 1. 広告の事前呼び出しについて
 1. Androidパッケージ名について
@@ -207,7 +207,7 @@ public class VideoRewardFailedData : EventArgs
 }
 ```
 
-## 6. DPF広告取得失敗時のGeniee動画リワード広告のロード
+## 6. DPF広告取得失敗時の動画リワード広告のロード
 DFPの取得失敗`HandleRewardBasedVideoFailedToLoad`のイベント内に以下を追加してください。
 ```
     public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
@@ -227,7 +227,7 @@ DFPの取得失敗`HandleRewardBasedVideoFailedToLoad`のイベント内に以�
 ```
 * RewardVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
 
-## 7. DPF広告取得失敗時のGeniee動画リワードインスタンス破棄処理を追加
+## 7. DPF広告取得失敗時の動画リワードインスタンス破棄処理を追加
 Androidの場合OnDestroy時に破棄処理を行うため、下記のようにApplication.Quitのコールバックを設定してください。
 ※ iOSのみ作成する場合は、必須ではありません。
 ```
