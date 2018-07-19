@@ -12,6 +12,10 @@
 ## 1. DFP動画リワードメディエーション広告SDK Unity Pluginを導入する 
 [[DFP動画リワードメディエーション広告SDK Unity Pluginの導入|RewardVideo-PluginInstallation_DFP]]
 
+上記ページの1,2を導入ください。
+1. Google Mobile Ads Unity pluginをUnityプロジェクトへインポート
+2. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
+
 ## 2. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。
 1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
