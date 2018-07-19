@@ -8,7 +8,6 @@
 1. DPF広告取得失敗時の動画リワード広告のロード
 1. DPF広告取得失敗時の動画リワードインスタンス破棄処理を追加
 1. 動画リワード広告の表示
-1. Androidパッケージ名について
 
 ## 1. DFP動画リワードメディエーション広告SDK Unity Pluginを導入する 
 [[DFP動画リワードメディエーション広告SDK Unity Pluginの導入|RewardVideo-PluginInstallation_DFP]]
@@ -268,11 +267,4 @@ void ShowRewardVideoAd()
         }
     }
 }
-```
-
-## 9. Androidパッケージ名について
-Assets/Plugins/Android/AndroidManifest.xml内のpackage名は適宜修正ください。
-
-```
- package="jp.co.geniee.GNSUnitySampleDfpRewardVideo"
 ```
