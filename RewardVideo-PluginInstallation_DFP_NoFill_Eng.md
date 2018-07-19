@@ -191,6 +191,7 @@ public void HandleRewardBasedVideoLeftApplication(object sender, EventArgs args)
 
 ```
 public class VideoRewardData: EventArgs
+{
     // name
     // ※ In the case of iOS, will always be null.
     public string AdName {get; set;}
