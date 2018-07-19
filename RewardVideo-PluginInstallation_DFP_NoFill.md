@@ -1,5 +1,6 @@
 # DFP動画リワード広告がNo fillとなる場合の対応手順
 
+1. はじめに 
 1. DFP動画リワードメディエーション広告SDK Unity Pluginを導入する 
 1. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. ImportしたUnity プラグインのライフサイクルActivityを書き換える
@@ -9,12 +10,18 @@
 1. DPF広告取得失敗時の動画リワードインスタンス破棄処理を追加
 1. 動画リワード広告の表示
 
+## 0. はじめに 
+[[DFP動画リワードメディエーション広告SDK Unity Pluginの導入|RewardVideo-PluginInstallation_DFP]]
+
+上記ページの手順に従ってDFPのみで広告再生ができることを確認。
+
 ## 1. DFP動画リワードメディエーション広告SDK Unity Pluginを導入する 
 [[DFP動画リワードメディエーション広告SDK Unity Pluginの導入|RewardVideo-PluginInstallation_DFP]]
 
 上記ページの1,2を導入ください。
 1. Google Mobile Ads Unity pluginをUnityプロジェクトへインポート
 2. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
+
 
 ## 2. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。
