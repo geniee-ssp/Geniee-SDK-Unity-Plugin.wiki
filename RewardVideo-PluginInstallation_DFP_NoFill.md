@@ -100,6 +100,7 @@ void RegistRewardVideoAdEventHandler()
 {
     if (!isRegistedRewardVideoEventHandler)
     {
+        // ここからNoFill対応時に使用する動画リワードイベント
         RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
         rewardVideoAd.OnAdLoaded += (object sender, System.EventArgs args) => {
             // 動画リワード広告のロードが完了した際の処理
@@ -118,6 +119,7 @@ void RegistRewardVideoAdEventHandler()
         rewardVideoAd.OnAdFailedToLoad += (object sender, VideoRewardFailedData args) => {
             // 動画リワード広告のロードが失敗した際の処理
         };
+        // ここまでNoFill対応時に使用する動画リワードイベント
         // Get singleton reward based video ad reference.
         RewardBasedVideoAd rewardBasedVideo = RewardBasedVideoAd.Instance;
         // Called when an ad request has successfully loaded.
