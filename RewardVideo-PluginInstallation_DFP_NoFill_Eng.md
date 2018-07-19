@@ -220,20 +220,20 @@ public class VideoRewardFailedData : EventArgs
 Please add the following in the event of failure to obtain `HandleRewardBasedVideoFailedToLoad` of DFP.
 
 ```
-    public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
-    {
-        MonoBehaviour.print(
-            "HandleRewardBasedVideoFailedToLoad event received with message: "
-            + args.Message);
-        string zoneId = "";
+public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
+{
+    MonoBehaviour.print(
+        "HandleRewardBasedVideoFailedToLoad event received with message: "
+        + args.Message);
+    string zoneId = "";
 #if UNITY_ANDROID
-        zoneId = "Please put the zoneId here";
+    zoneId = "Please put the zoneId here";
 #elif UNITY_IPHONE
-        zoneId = "Please put the zoneId here";
+    zoneId = "Please put the zoneId here";
 #endif
-        RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
-        rewardVideoAd.LoadAd (zoneId);
-    }
+    RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
+    rewardVideoAd.LoadAd (zoneId);
+}
 ```
 
 * RewardVideoAd instance, will be the singleton object for operating the video reward advertising.
