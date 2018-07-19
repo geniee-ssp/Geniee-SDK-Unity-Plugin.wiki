@@ -177,7 +177,7 @@ void ShowRewardVideoAd()
 
 広告表示後、事前に次の広告をロードしたい場合の注意点
 
-報酬付与イベント(HandleRewardBasedVideoRewarded)内ではなく、広告クローズイベント(HandleRewardBasedVideoClosed)内へrewardBasedVideo.LoadAd(request, adUnitId);を実装してください。
+報酬付与イベント`HandleRewardBasedVideoRewarded`内ではなく、広告クローズイベント`HandleRewardBasedVideoClosed`内へ`rewardBasedVideo.LoadAd(request, adUnitId);`を実装してください。
 
 
 ## 7. テストデバイスID設定方法
