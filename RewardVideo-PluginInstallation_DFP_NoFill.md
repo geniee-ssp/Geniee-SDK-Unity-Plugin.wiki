@@ -219,20 +219,20 @@ public class VideoRewardFailedData : EventArgs
 ## 6. DPF広告取得失敗時の動画リワード広告のロード
 DFPの取得失敗`HandleRewardBasedVideoFailedToLoad`のイベント内に以下を追加してください。
 ```
-    public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
-    {
-        MonoBehaviour.print(
-            "HandleRewardBasedVideoFailedToLoad event received with message: "
-            + args.Message);
-        string zoneId = "";
+public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
+{
+    MonoBehaviour.print(
+        "HandleRewardBasedVideoFailedToLoad event received with message: "
+        + args.Message);
+    string zoneId = "";
 #if UNITY_ANDROID
-        zoneId = "ここにzoneIdを入れてください";
+    zoneId = "ここにzoneIdを入れてください";
 #elif UNITY_IPHONE
-        zoneId = "ここにzoneIdを入れてください";
+    zoneId = "ここにzoneIdを入れてください";
 #endif
-        RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
-        rewardVideoAd.LoadAd(zoneId);
-    }
+    RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
+    rewardVideoAd.LoadAd(zoneId);
+}
 ```
 * RewardVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
 
