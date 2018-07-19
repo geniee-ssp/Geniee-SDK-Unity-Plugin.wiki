@@ -8,7 +8,6 @@
 1. DPF広告取得失敗時の動画リワード広告のロード
 1. DPF広告取得失敗時の動画リワードインスタンス破棄処理を追加
 1. 動画リワード広告の表示
-1. 広告の事前呼び出しについて
 1. Androidパッケージ名について
 
 ## 1. DFP動画リワードメディエーション広告SDK Unity Pluginを導入する 
@@ -271,13 +270,7 @@ void ShowRewardVideoAd()
 }
 ```
 
-## 9. 広告の事前呼び出しについて
-
-広告表示後、事前に次の広告をロードしたい場合の注意点
-
-報酬付与イベント(OnAdRewarded)内ではなく、広告クローズイベント(OnAdClosed)内へLoadAd(zoneId);を実装してください。
-
-## 10. Androidパッケージ名について
+## 9. Androidパッケージ名について
 Assets/Plugins/Android/AndroidManifest.xml内のpackage名は適宜修正ください。
 
 ```
