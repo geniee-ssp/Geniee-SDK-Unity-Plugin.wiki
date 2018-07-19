@@ -1,6 +1,6 @@
 # DFP動画リワード広告がNo fillとなる場合の対応手順
 
-1. はじめに 
+0. はじめに 
 1. DFP動画リワードメディエーション広告SDK Unity Pluginを導入する 
 1. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. ImportしたUnity プラグインのライフサイクルActivityを書き換える
