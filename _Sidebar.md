@@ -5,6 +5,7 @@
   - [[バナー広告とは|Banner-Readme]]
   - [[バナー広告SDK Unity Pluginの導入|Banner-Install-SDK-Unity-Plugin]]
   - [[バナー広告|Banner-Integration-For-Unity]]
+  - [[バナー広告サンプルの実行確認|Banner-RunSample]]
 
 **動画リワード広告SDK Unity Pluginの実装**
 

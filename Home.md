@@ -7,6 +7,7 @@
   - [[バナー広告とは|Banner-Readme]]
   - [[バナー広告SDK Unity Pluginの導入|Banner-Install-SDK-Unity-Plugin]]
   - [[バナー広告|Banner-Integration-For-Unity]]
+  - [[バナー広告サンプルの実行確認|Banner-RunSample]]
 
 ### 動画リワード広告SDK Unity Pluginの実装
   - [[動画リワード広告について|RewardVideo-Readme]]
@@ -37,6 +38,7 @@
   - [[Banner advertisement Readme|Banner-Readme_Eng]]
   - [[Implementation of Banner advertisement SDK Unity Plugin|Banner-Install-SDK-Unity-Plugin_Eng]]
   - [[Banner advertisement|Banner-Integration-For-Unity_Eng]]
+  - [[Execution confirmation of banner ad sample|Banner-RunSample_Eng]]
 
 ### Implementation of RewardVideo advertisement SDK Unity Plugin
   - [[Implementation of RewardVideo advertisement Readme|RewardVideo-Readme_Eng]]
