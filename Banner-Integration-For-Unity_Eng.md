@@ -6,7 +6,7 @@ Depending on the size of the inventory, you can place it as icon type advertisem
 ## Preparation for implementation
 To prepare for mounting banner ads, from the start guide below,
 It is necessary to install Geniee SDK Unity Plugin in the project.
-[Start Guide](https://github.com/geniee-ssp/Geniee-SDK-Unity-Plugin/wiki/Install-SDK-Unity-Plugin)
+[Start Guide](Banner-Install-SDK-Unity-Plugin_Eng)
 
 ## Output of XCode project
 

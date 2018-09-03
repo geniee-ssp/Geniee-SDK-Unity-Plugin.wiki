@@ -6,7 +6,7 @@
 ## 実装準備
 バナー広告の実装準備は、下記スタートガイドを参照して、  
 Geniee SDK Unity Plugin をプロジェクトにインストールします。  
-[スタートガイド](https://github.com/geniee-ssp/Geniee-SDK-Unity-Plugin/wiki/Install-SDK-Unity-Plugin)
+[スタートガイド](Banner-Install-SDK-Unity-Plugin)
 
 ## XCodeプロジェクトの出力
 
