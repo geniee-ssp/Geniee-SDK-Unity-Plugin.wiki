@@ -68,7 +68,7 @@ Introducing libraries with gradle
 
 	```
 		<!-- GNAdSDK -->
-	    <androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.1.3">
+	    <androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.0">
 	    <androidSdkPackageIds>
 	        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	      </androidSdkPackageIds>
@@ -80,7 +80,7 @@ Introducing libraries with gradle
 	```
 	Please make sure that the Geniss SDK file to be used has the following library created under Assets> Plugins> Android.
 
-	* jp.co.geniee.gnadsdk.GNAdSDK-3.1.3.aar
+	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.0.aar
 
 6. Open `PlayServicesResolver>Editor> GNDependencies` and add` GNSRewardAdapter` by adding the following. We will change the description by Ad Network.
 
@@ -88,7 +88,7 @@ Introducing libraries with gradle
 
 	```
 		<!-- GNSRewardAdapter All ADNW-->
-	    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.2.0">
+	    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.3.0">
 	    <androidSdkPackageIds>
 	        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	      </androidSdkPackageIds>
@@ -104,16 +104,16 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.3.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
@@ -148,7 +148,7 @@ Introducing libraries with gradle
 
 	```
 	<!-- GNSRewardAdapter Maio -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Maio:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Maio:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -161,7 +161,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 			
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.3.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
@@ -174,7 +174,7 @@ Introducing libraries with gradle
 
 	```
 	<!-- GNSRewardAdapter AppLovin -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AppLovin:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AppLovin:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -186,7 +186,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.3.0.aar
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
@@ -198,7 +198,7 @@ Introducing libraries with gradle
 
 	```
 	<!-- GNSRewardAdapter UnityAds -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-UnityAds:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-UnityAds:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -210,7 +210,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.3.0.aar
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
@@ -221,7 +221,7 @@ Introducing libraries with gradle
 
 	```
 	<!-- GNSRewardAdapter AdColony -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -234,7 +234,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.3.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
@@ -247,7 +247,7 @@ Introducing libraries with gradle
 
 	```
 	<!-- GNSRewardAdapter CAReward -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -259,7 +259,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.3.0.aar
 	
 	Please add the library of the ad network to be used from `RewardVideo-Adnws-Android-SDK` to `Assets> Plugins>Android` directory.
 	
@@ -273,7 +273,7 @@ Introducing libraries with gradle
 
 	```
 			<!-- GNSRewardAdapter Tapjoy -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Tapjoy:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Tapjoy:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -285,7 +285,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 	
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.3.0.aar
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
@@ -296,7 +296,7 @@ Introducing libraries with gradle
 
 	```
 	<!-- GNSRewardAdapter Vungle -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Vungle:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Vungle:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -309,7 +309,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.3.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
@@ -331,7 +331,7 @@ Introducing libraries with gradle
 
 	```
 		<!-- GNSRewardAdapter Nend -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -344,7 +344,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.3.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
@@ -357,7 +357,7 @@ Introducing libraries with gradle
 
 	```
 		<!-- GNSRewardAdapter Amoad -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Amoad:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Amoad:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -369,7 +369,7 @@ Introducing libraries with gradle
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets> Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.3.0.aar
 
 	
 	Please add the library of the ad network to be used from `RewardVideo-Adnws-Android-SDK` to `Assets> Plugins>Android` directory.
@@ -390,15 +390,15 @@ If you followed the `Installing libraries with Maven` procedure, you do not need
 Please add SDK below Assets> Plugins> directly under Android.
 
 * GNAdSDK-X.X.X.jar
-* GNSRewardAdapter-AdColony-2.2.0.jar
-* GNSRewardAdapter-Amoad-2.2.0.jar
-* GNSRewardAdapter-AppLovin-2.2.0.jar
-* GNSRewardAdapter-CAReward-2.2.0.jar
-* GNSRewardAdapter-Maio-2.2.0.jar
-* GNSRewardAdapter-Nend-2.2.0.jar
-* GNSRewardAdapter-Tapjoy-2.2.0.jar
-* GNSRewardAdapter-UnityAds-2.2.0.jar
-* GNSRewardAdapter-Vungle-2.2.0.jar
+* GNSRewardAdapter-AdColony-2.3.0.jar
+* GNSRewardAdapter-Amoad-2.3.0.jar
+* GNSRewardAdapter-AppLovin-2.3.0.jar
+* GNSRewardAdapter-CAReward-2.3.0.jar
+* GNSRewardAdapter-Maio-2.3.0.jar
+* GNSRewardAdapter-Nend-2.3.0.jar
+* GNSRewardAdapter-Tapjoy-2.3.0.jar
+* GNSRewardAdapter-UnityAds-2.3.0.jar
+* GNSRewardAdapter-Vungle-2.3.0.jar
 
 Please add the library of the ad network to be used from `RewardVideo-Adnws-Android-SDK` to Assets> Plugins> directly under Android.
 

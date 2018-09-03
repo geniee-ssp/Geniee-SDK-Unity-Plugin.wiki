@@ -68,7 +68,7 @@
 
 	```
 	<!-- GNAdSDK -->
-	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.1.3">
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.0">
 	<androidSdkPackageIds>
 	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	  </androidSdkPackageIds>
@@ -79,14 +79,14 @@
 	```
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
-	* jp.co.geniee.gnadsdk.GNAdSDK-3.1.3.aar
+	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.0.aar
 
 	
 5. `PlayServicesResolver>Editor>GNDependencies` を開き、GNAdDFPRewardMediationAdapterを取得するために、以下を記述します。
 
 	```
     <!-- GNAdDFPRewardMediationAdapter -->
-    <androidPackage spec="jp.co.geniee.gnaddfprewardmediationadapter:GNAdDFPRewardMediationAdapter:1.0.0">
+    <androidPackage spec="jp.co.geniee.gnaddfprewardmediationadapter:GNAdDFPRewardMediationAdapter:1.1.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -97,7 +97,7 @@
 	```
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
-	* jp.co.geniee.gnaddfprewardmediationadapter. GNAdDFPRewardMediationAdapter-1.0.0.aar
+	* jp.co.geniee.gnaddfprewardmediationadapter. GNAdDFPRewardMediationAdapter-1.1.0.aar
 
 
 6. `PlayServicesResolver > Editor > GNDependencies` を開き、以下を追記することで`GNSRewardAdapter`を導入します。アドネットワークによって、記載を変更します。
@@ -106,7 +106,7 @@
 
 	```
 	<!-- GNSRewardAdapter All ADNW-->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -122,16 +122,16 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.2.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.3.0.aar
 
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
@@ -167,7 +167,7 @@
 
 	```
 	<!-- GNSRewardAdapter Maio -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Maio:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Maio:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -180,7 +180,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.3.0.aar
 
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
@@ -193,7 +193,7 @@
 
 	```
 	<!-- GNSRewardAdapter AppLovin -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AppLovin:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AppLovin:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -205,7 +205,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.3.0.aar
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 	
@@ -217,7 +217,7 @@
 
 	```
 	<!-- GNSRewardAdapter UnityAds -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-UnityAds:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-UnityAds:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -229,7 +229,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.3.0.aar
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 	
@@ -240,7 +240,7 @@
 
 	```
     <!-- GNSRewardAdapter AdColony -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -253,7 +253,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.3.0.aar
 
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
@@ -266,7 +266,7 @@
 
 	```
     <!-- GNSRewardAdapter CAReward -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -278,7 +278,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.3.0.aar
 	
 	`RewardVideo-Adnws-Android-SDK`から使用するアドネットワークのライブラリを Assets > Plugins > Android 直下に追加してください。
 	
@@ -292,7 +292,7 @@
 
 	```
     <!-- GNSRewardAdapter Tapjoy -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Tapjoy:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Tapjoy:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -304,7 +304,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 	
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.3.0.aar
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 	
@@ -315,7 +315,7 @@
 
 	```
 	<!-- GNSRewardAdapter Vungle -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Vungle:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Vungle:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -328,7 +328,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.3.0.aar
 
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
@@ -350,7 +350,7 @@
 
 	```
     <!-- GNSRewardAdapter Nend -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -363,7 +363,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.3.0.aar
 
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
@@ -376,7 +376,7 @@
 
 	```
     <!-- GNSRewardAdapter Amoad -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Amoad:2.2.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Amoad:2.3.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -388,7 +388,7 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.2.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.3.0.aar
 
 	
 	`RewardVideo-Adnws-Android-SDK`から使用するアドネットワークのライブラリを Assets > Plugins > Android 直下に追加してください。
@@ -408,15 +408,15 @@
 以下SDKをAssets > Plugins > Android 直下に追加してください。
 
 * GNAdSDK-X.X.X.jar
-* GNSRewardAdapter-AdColony-2.2.0.jar
-* GNSRewardAdapter-Amoad-2.2.0.jar
-* GNSRewardAdapter-AppLovin-2.2.0.jar
-* GNSRewardAdapter-CAReward-2.2.0.jar
-* GNSRewardAdapter-Maio-2.2.0.jar
-* GNSRewardAdapter-Nend-2.2.0.jar
-* GNSRewardAdapter-Tapjoy-2.2.0.jar
-* GNSRewardAdapter-UnityAds-2.2.0.jar
-* GNSRewardAdapter-Vungle-2.2.0.jar
+* GNSRewardAdapter-AdColony-2.3.0.jar
+* GNSRewardAdapter-Amoad-2.3.0.jar
+* GNSRewardAdapter-AppLovin-2.3.0.jar
+* GNSRewardAdapter-CAReward-2.3.0.jar
+* GNSRewardAdapter-Maio-2.3.0.jar
+* GNSRewardAdapter-Nend-2.3.0.jar
+* GNSRewardAdapter-Tapjoy-2.3.0.jar
+* GNSRewardAdapter-UnityAds-2.3.0.jar
+* GNSRewardAdapter-Vungle-2.3.0.jar
 
 `RewardVideo-Adnws-Android-SDK`から使用するアドネットワークのライブラリを Assets > Plugins > Android 直下に追加してください。
 
