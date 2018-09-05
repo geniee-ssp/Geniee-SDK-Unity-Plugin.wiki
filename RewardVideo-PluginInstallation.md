@@ -11,6 +11,7 @@ UnityへのGeniee 動画リワード広告 SDK Unity Plugin導入手順を説明
 
 ## 1. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。
+2. [https://github.com/googlesamples/unity-jar-resolver](https://github.com/googlesamples/unity-jar-resolver)を参照し、`PlayServicesResolver`を導入します。
 1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
 1. reward側のDistフォルダの`GNSAdSDKUnityPlugin-X.X.X.unitypackage`ファイルを選択します。
 1. 以下ファイルのチェックボックスがオンになっていることを確認して、`Import` をクリックします。
@@ -35,11 +36,6 @@ UnityへのGeniee 動画リワード広告 SDK Unity Plugin導入手順を説明
     * PlayServicesResolver
         * Editor
             * GNDependencies.xml
-            * Google.IOSResolver_v1.2.64.0.dll
-            * Google.JarResolver_v1.2.64.0.dll
-            * Google.VersionHandler.dll
-            * Google.VersionHandlerImpl_v1.2.64.0.dll
-            * play-services-resolver_v1.2.64.0.txt
     * Plugins
         * Android
             * AndroidManifest.xml

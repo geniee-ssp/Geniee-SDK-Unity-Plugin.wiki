@@ -9,6 +9,7 @@ I will explain the procedure for installing Plugin to Unity.
 
 ## 1. Import GNSAdSDKUnityPlugin-X.X.X to Unity project
 1. Open the Unity project that incorporates the plugin.
+2. Refer to [https://github.com/googlesamples/unity-jar-resolver] (http://github.com/googlesamples/unity-jar-resolver) and introduce `PlayServicesResolver`.
 1. Select Assets -> Import Package -> Custom Package from the menu bar.
 1. Select the `GNSAdSDKUnityPlugin-X.X.X.unitypackage` file in the Dist folder.
 1. Make sure all files' checkboxes are checked and click `Import`.
