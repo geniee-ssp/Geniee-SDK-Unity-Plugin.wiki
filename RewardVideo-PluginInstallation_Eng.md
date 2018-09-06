@@ -1,6 +1,7 @@
 # Plugin Installation Procedure
 I will explain the procedure for installing Plugin to Unity.
 
+1. Import Google Mobile Ads Unity plugin into Unity project
 1. Import GNSAdSDKUnityPlugin-X.X.X to Unity project
 1. Register events for video reward advertisement using Plugin API
 1. Add discard processing
