@@ -54,11 +54,11 @@ When confirming the operation, please check in the following environment. (* Ope
 ### button
 
 | Name | Uses |
-|: - |: - |
+|:--|:--|
 | Unit ID | Enter Unit ID |
 | Size | Select the size of the banner to display |
 | Position | Select the position to display the banner |
-Load | Load Rewards Videos |
+| Load | Load Rewards Videos |
 
 ### Operation example
 
