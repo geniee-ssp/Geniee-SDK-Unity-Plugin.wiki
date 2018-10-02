@@ -61,7 +61,7 @@ Please set it to YES.
 ### 4. Manual deployment (deprecated)
 1. To implement the manual installation procedure, first refer to the manual installation procedure of the banner and implement manual installation.
 
-[[Banner advertisement (manual installation manual) | Banner-BuildPackage_not_use_cocoapods_iOS]]
+	[[Banner advertisement (manual installation manual) | Banner-BuildPackage_not_use_cocoapods_iOS]]
 
 1. https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/GNAdDFPBannerMediationAdapter/Framework/
 GNAdDFPBannerMediationAdapter.framework from DL

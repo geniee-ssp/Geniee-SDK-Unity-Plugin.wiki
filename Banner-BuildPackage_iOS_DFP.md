@@ -59,7 +59,7 @@ YESに設定してください。
 ### 4.手動で導入する（非推奨）
 1. 手動導入手順を実施するには、まずバナーの手動導入手順を参照して、手動導入を実施してください。
 
-[[バナー広告(手動導入マニュアル)|Banner-BuildPackage_not_use_cocoapods_iOS]]
+	[[バナー広告(手動導入マニュアル)|Banner-BuildPackage_not_use_cocoapods_iOS]]
 
 1. https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/GNAdDFPBannerMediationAdapter/Framework/
 からGNAdDFPBannerMediationAdapter.frameworkをDL
