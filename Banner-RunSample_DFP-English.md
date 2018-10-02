@@ -33,8 +33,8 @@ Please refer to the following.
 * Package build on iOS Device is not set by default, please set original `Bundle Identifier`. (Build Settings -> Player Settings -> Other Settings -> Identification.)
 
 
-  - [[DFP Banner Mediation Ad (Android Package Build Instructions) | Banner-BuildPackage_Android_DFP]]
-  - [[DFP Banner Mediation Ad (iOS Package Build Instructions) | Banner-BuildPackage_iOS_DFP]]
+	- [[DFP Banner Mediation Ad (Android Package Build Instructions) | Banner-BuildPackage_Android_DFP]]
+	- [[DFP Banner Mediation Ad (iOS Package Build Instructions) | Banner-BuildPackage_iOS_DFP]]
 
 * When you check the sample of the xcode project built for iOS, please contact the sales representative.
 
