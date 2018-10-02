@@ -6,7 +6,7 @@ I will explain how to check the operation using samples.
 1. Double click Assets -> Sample -> Scenes -> MainScene and open the scene.
 2. Double-click Canvas under MainScene to edit Scene.
 
-! [] (images/unity-openscene-dfp.png)
+! [] (images/unity-openscene-dfp-banner.png)
 
 ## 2. Selection of Platform
 

@@ -59,7 +59,6 @@
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
 	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.1.aar
-
 	
 5. `PlayServicesResolver>Editor>GNDependencies` を開き、`GNAdDFPRewardMediationAdapter`を取得するために、以下を記述します。
 
@@ -74,6 +73,7 @@
       </repositories>
     </androidPackage>
 	```
+	
 	使用するGeniee SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
 	* jp.co.geniee.gnaddfpbannermediationadapter. GNAdDFPBannerMediationAdapter-1.0.0.aar
@@ -117,7 +117,7 @@ Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
 1. メニューバーの File -> Build Settings の順に選択します。
 1. Platform の Android を選択します。
 1. BuildSystem: "Gradle"を選択します。
-1. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
+1. Bundle Identifierなどを編集していない場合は、`Player Settings`を押し、必要な設定項目を編集してください。
 1. `Build & Run`することでパッケージビルドの確認が出来ます。
 
 ※ Unity Preferences -> External Toolsの`SDK`と`JDK`のパスを記述していない場合は、記述してからパッケージを作成してください。<br>
