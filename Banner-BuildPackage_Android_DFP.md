@@ -21,7 +21,6 @@
 2. 使用するファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
 	* AndroidManifest.xml
-	* GNSExtendsDfpUnityPlayerActivity.jar
 	* mainTemplate.gradle
 
 3. 使用するAndroid Supportファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。

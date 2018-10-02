@@ -21,7 +21,6 @@ Please follow the build procedure below.
 2. Make sure that the following library is created under Assets> Plugins> Android file to be used.
 
 * AndroidManifest.xml
-* GNSExtendsDfpUnityPlayerActivity.jar
 * mainTemplate.gradle
 
 3. Make sure that the Android Support file to be used has the following library created under `Assets>Plugins>Android`.
