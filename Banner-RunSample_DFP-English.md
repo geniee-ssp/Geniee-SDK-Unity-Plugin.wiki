@@ -34,7 +34,7 @@ Please refer to the following.
 
 
   - [[DFP Banner Mediation Ad (Android Package Build Instructions) | Banner-BuildPackage_Android_DFP]]
-  - [[DFP Banner Mediation Ad (iOS Package Build Instructions) | Banner-BuildPackage _ iOS _ DFP]]
+  - [[DFP Banner Mediation Ad (iOS Package Build Instructions) | Banner-BuildPackage_iOS_DFP]]
 
 * When you check the sample of the xcode project built for iOS, please contact the sales representative.
 
