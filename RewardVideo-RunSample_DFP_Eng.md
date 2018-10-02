@@ -35,6 +35,8 @@ Please refer to the following.
   - [[DFP Video Reward Mediation Ad (Android Package Build Instructions) |RewardVideo-BuildPackage_Android_DFP_Eng]]
   - [[DFP Video Reward Mediation Ad (iOS Package Build Instructions) |RewardVideo-BuildPackage_iOS_DFP_Eng]]
 
+ * When you check the sample of the xcode project built for iOS, please contact the sales representative.
+
 ## 5. Operation check
 
 When confirming the operation, please check in the following environment. (* Operation check can not be performed on Unity's Game view.)

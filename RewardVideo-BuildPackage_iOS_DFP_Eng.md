@@ -134,9 +134,6 @@ This is to allow Tapjoy's SDK to display cached content on the device. If you do
 #### Enable Modules(C and Objective-C)
 Please set it to YES.
 
-#### The introduction with Cocoapods is over.
-* CAReward, AMoAd is not compatible with Cocoapods, so please refer to the manual introduction below for introduction.
-
 ### 4. To resolve the conflict of GoogleMobileAds
 1. Delete the `` `-framework" GoogleMobileAds "` `` from the following file in the xcode project
 
@@ -146,11 +143,14 @@ Please set it to YES.
     * Pods-Unity-iPhone.releaseforrunning.xcconfig
     * Pods-Unity-iPhone.debug.xcconfig
 
+#### The introduction with Cocoapods is over.
+* CAReward, AMoAd is not compatible with Cocoapods, so please refer to the manual introduction below for introduction.
+
 ### 5. Introduce manually (Deprecated)
+1. To implement the manual installation procedure, please refer to the manual introduction procedure of Video Rewards first and implement manual installation.
+	
+	[[RewardVideo advertisement (manual installation manual)|RewardVideo-BuildPackage_not_use_cocoapods_iOS_Eng]]
 
-[[RewardVideo advertisement (manual installation manual)|RewardVideo-BuildPackage_not_use_cocoapods_iOS_Eng]]
-
-#### The introduction of GenieeDFP Rewards mediation adapter
 1. https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/GNAdDFPRewardMediationAdapter/Framework/
 DL the GNAdDFPRewardMediationAdapter.framework from
 1. Drag and drop the GNAdDFPRewardMediationAdapter.framework to the Framework

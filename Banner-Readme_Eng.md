@@ -6,7 +6,7 @@
 ## operating requirements
 ### Android
 - It is intended for version 4.0 or later Android.
-- Build target of the SDK has become version 8.0.
+- Build target of the SDK has become version 28.0.
 
 ### iOS
 - It is intended for version 9 or later of iOS.

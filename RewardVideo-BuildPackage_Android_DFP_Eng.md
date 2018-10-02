@@ -77,7 +77,7 @@ Please follow the build procedure below.
 	  </repositories>
 	</androidPackage>
 	```
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
 	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.0.aar
 
@@ -96,7 +96,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
 	* jp.co.geniee.gnaddfprewardmediationadapter. GNAdDFPRewardMediationAdapter-1.1.0.aar
 
@@ -121,7 +121,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-2.3.0.aar
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.3.0.aar
@@ -178,7 +178,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.3.0.aar
 
@@ -203,7 +203,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.3.0.aar
 
@@ -227,7 +227,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.3.0.aar
 
@@ -251,7 +251,7 @@ Please follow the build procedure below.
     </androidPackage>
     ```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.3.0.aar
 
@@ -276,7 +276,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.3.0.aar
 	
@@ -302,7 +302,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 	
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.3.0.aar
 
@@ -326,7 +326,7 @@ Please follow the build procedure below.
     </androidPackage>-->
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.3.0.aar
 
@@ -361,7 +361,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.3.0.aar
 
@@ -386,7 +386,7 @@ Please follow the build procedure below.
     </androidPackage>
 	```
 	
-	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
 	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.3.0.aar
 
@@ -408,6 +408,7 @@ If you followed the `Introducing libraries with Maven` procedure, you do not nee
 Please add SDK below `Assets>Plugins>Android` directory.
 	
 * GNAdSDK-X.X.X.jar
+* GNAdDFPRewardMediationAdapter-X.X.X.jar
 * GNSRewardAdapter-AdColony-2.3.0.jar
 * GNSRewardAdapter-Amoad-2.3.0.jar
 * GNSRewardAdapter-AppLovin-2.3.0.jar
@@ -646,3 +647,4 @@ If you want to use your own Activity, add the following method and interface to 
     super.onPause();
   }
 ```
+	

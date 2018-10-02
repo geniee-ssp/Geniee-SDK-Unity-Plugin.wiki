@@ -38,6 +38,8 @@ Please refer to the following.
 
 [Package Build Procedure] (BuildPackage.md)
 
+* When you check the sample of the xcode project built for iOS, please contact the sales representative.
+
 ## 6. Operation check
 
 When confirming the operation, please check in the following environment. (* Operation check can not be performed on Unity's Game view.)

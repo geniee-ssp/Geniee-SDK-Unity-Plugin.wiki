@@ -91,4 +91,15 @@ If properly set at this point, ads will be displayed at runtime.
 If properly set at this point, ads will be displayed at runtime.
 
 </div></details>
-<br>
+
+### About Hardware Acceleration Settings
+If you want to display the banner's video properly, hardware acceleration must be set.
+
+```
+<application android:hardwareAccelerated="true">
+</application>
+
+or
+
+<activity android:hardwareAccelerated="true"/>
+```

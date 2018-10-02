@@ -36,6 +36,8 @@ iPhone 5 Tall(9:16) など縦サイズに変えてください。
   - [[動画リワード広告(Androidパッケージビルド手順)|RewardVideo-BuildPackage_Android]]
   - [[動画リワード広告(iOSパッケージビルド手順)|RewardVideo-BuildPackage_iOS]]
 
+※ iOS用にビルドしたxcodeプロジェクトのサンプルを確認する場合は、営業担当者に連絡をお願いいたします。
+
 ## 5. 動作確認
 
 動作を確認する際は、下記環境で確認してください。（※ UnityのGameビュー上では動作確認はできません。）

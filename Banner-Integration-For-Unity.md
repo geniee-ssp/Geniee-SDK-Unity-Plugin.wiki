@@ -98,5 +98,16 @@ Geniee SDK Unity Plugin をプロジェクトにインストールします。
 
 
 </div></details>
-<br>
+
+### ハードウェアアクセラレーションの設定について
+バナーの動画を正常に表示する場合、ハードウェアアクセラレーションを設定しなければなりません。
+
+```
+<application android:hardwareAccelerated="true">
+</application>
+
+or
+
+<activity android:hardwareAccelerated="true"/>
+```
 
