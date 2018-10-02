@@ -48,11 +48,11 @@
   - [[Execution confirmation of banner ad sample|Banner-RunSample_Eng]]
 
 ### DFP Banner Mediation Advertisement SDK Unity Plugin Implementation
-  - [[DFP Banner Mediation Ad Readme| Banner-Readme_DFP_Eng]]
-  - [[DFP Banner Mediation Advertising SDK Unity Plugin Introduction|Banner-PluginInstallation_DFP_Eng]]
-  - [[DFP Banner Mediation Ad (Android Package Build Instructions)|Banner-BuildPackage_Android_DFP_Eng]]
-  - [[DFP Banner Mediation Ad (iOS Package Build Instructions)|Banner-BuildPackage_iOS_DFP_Eng]]
-  - [[DFP Banner Mediation Ad Sample Execution Confirmation|Banner-RunSample_DFP_Eng]]
+  - [[DFP Banner Mediation Ad Readme| Banner-Readme_DFP-English]]
+  - [[DFP Banner Mediation Advertising SDK Unity Plugin Introduction|Banner-PluginInstallation_DFP-English]]
+  - [[DFP Banner Mediation Ad (Android Package Build Instructions)|Banner-BuildPackage_Android_DFP-English]]
+  - [[DFP Banner Mediation Ad (iOS Package Build Instructions)|Banner-BuildPackage_iOS_DFP-English]]
+  - [[DFP Banner Mediation Ad Sample Execution Confirmation|Banner-RunSample_DFP-English]]
   
 ### Implementation of RewardVideo advertisement SDK Unity Plugin
   - [[Implementation of RewardVideo advertisement Readme|RewardVideo-Readme_Eng]]
