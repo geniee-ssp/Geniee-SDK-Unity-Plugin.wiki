@@ -30,7 +30,7 @@ Please be created in accordance with the following procedure.
 
     <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
 
-    <iosPod name="Geniee-iOS-SDK" version="~> 3.0.0" />
+    <iosPod name="Geniee-iOS-SDK" />
 
   </iosPods>
 

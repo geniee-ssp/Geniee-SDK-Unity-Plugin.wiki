@@ -68,7 +68,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNAdSDK -->
-	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.0">
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.1">
 	<androidSdkPackageIds>
 	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	  </androidSdkPackageIds>
@@ -79,7 +79,7 @@ Please follow the build procedure below.
 	```
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
-	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.0.aar
+	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.1.aar
 
 	
 5. Open `PlayServicesResolver>Editor>GNDependencies` and get the GNAdDFPRewardMediationAdapter by writing:

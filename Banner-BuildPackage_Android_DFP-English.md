@@ -45,6 +45,7 @@ Please follow the build procedure below.
 
 4. Open `PlayServicesResolver>Editor>GNDependencies` and get the following to get `GNAdSDK`.
 
+
 	```
 	<!-- GNAdSDK -->
 	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.1">
@@ -56,6 +57,10 @@ Please follow the build procedure below.
 	  </repositories>
 	</androidPackage>
 	```
+	
+	* When implementing DFP banner mediation, the Geniee SDK must be version 3.2.1 or higher.
+	
+	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
 	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.1.aar

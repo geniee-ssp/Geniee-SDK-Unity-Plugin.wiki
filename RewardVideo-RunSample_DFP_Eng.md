@@ -56,11 +56,10 @@ When confirming the operation, please check in the following environment. (* Ope
 ### button
 
 | Name | Uses |
-|: - |: - |
+|:-- |:-- |
 Load | Load RewardVideo |
 | Show | Play RewardVideo |
 | NextScene | Move to Sub scene or Main scene |
-| Exit | Exit the application |
 
 ### Operation example
 

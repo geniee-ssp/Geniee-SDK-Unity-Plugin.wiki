@@ -56,6 +56,10 @@
 	  </repositories>
 	</androidPackage>
 	```
+	
+	* DFPバナーメディエーションを実施する場合、Geniee SDKはバージョン3.2.1以上である必要があります。 
+
+	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
 	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.1.aar

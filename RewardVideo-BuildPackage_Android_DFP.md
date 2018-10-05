@@ -68,7 +68,7 @@
 
 	```
 	<!-- GNAdSDK -->
-	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.0">
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.1">
 	<androidSdkPackageIds>
 	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	  </androidSdkPackageIds>
@@ -79,7 +79,7 @@
 	```
 	使用するGeniee SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
-	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.0.aar
+	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.1.aar
 
 	
 5. `PlayServicesResolver>Editor>GNDependencies` を開き、GNAdDFPRewardMediationAdapterを取得するために、以下を記述します。
