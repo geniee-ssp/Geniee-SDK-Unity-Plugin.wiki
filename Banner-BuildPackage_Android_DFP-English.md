@@ -48,7 +48,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNAdSDK -->
-	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.1">
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:4.0.0">
 	<androidSdkPackageIds>
 	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	  </androidSdkPackageIds>
@@ -63,14 +63,14 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
-	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.1.aar
+	* jp.co.geniee.gnadsdk.GNAdSDK-4.0.0.aar
 
 	
 5. Open `PlayServicesResolver>Editor>GNDependencies` and get the following to get `GNAdDFPRewardMediationAdapter`.
 
 	```
     <!-- GNAdDFPBannerMediationAdapter -->
-    <androidPackage spec="jp.co.geniee.gnaddfpbannermediationadapter: GNAdDFPBannerMediationAdapter:1.0.0">
+    <androidPackage spec="jp.co.geniee.gnaddfpbannermediationadapter: GNAdDFPBannerMediationAdapter:4.0.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -81,7 +81,7 @@ Please follow the build procedure below.
 	```
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
-	* jp.co.geniee.gnaddfpbannermediationadapter. GNAdDFPBannerMediationAdapter-1.0.0.aar
+	* jp.co.geniee.gnaddfpbannermediationadapter. GNAdDFPBannerMediationAdapter-4.0.0.0.aar
 
 
 ### Manually installing libraries (Deprecated)
@@ -92,12 +92,15 @@ If you followed the `Installing libraries with Maven` procedure, you do not need
 
 Please add SDK below Assets> Plugins> directly under Android.
 
-* GNAdSDK-X.X.X.jar
-* GNAdDFPRewardMediationAdapter-1.0.0.jar
+* GNAdSDK-4.0.0.jar
+* GNAdDFPRewardMediationAdapter-4.0.0.0.jar
 
 </details>
 
 ## 2. Edit AndroidManifest.xml
+
+
+<details><summary> Manual introduction procedure here </summary>
 
 Edit Assets -> Plugins -> Android -> AndroidManifest.xml.
 
@@ -117,6 +120,8 @@ Please add the following.
 <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
 ```
+
+</details>
 
 ## 3. Build procedure
 1. Select File -> Build Settings from the menu bar.

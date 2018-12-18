@@ -130,6 +130,7 @@ public class VideoRewardFailedData : EventArgs
 ## 4. 破棄処理を追加
 Androidの場合OnDestroy時に破棄処理を行うため、下記のようにApplication.Quitのコールバックを設定してください。
 ※ iOSのみ作成する場合は、必須ではありません。
+
 ```
 using GNSAdSDK.Api;
 
@@ -143,6 +144,7 @@ void OnApplicationQuit()
 
 ## 5. 動画リワード広告のロード
 以下は、動画リワード広告のロードに必要なコードです。
+
 ```
 using GNSAdSDK.Api;
 
@@ -160,12 +162,14 @@ void LoadRewardVideoAd()
     rewardVideoAd.LoadAd(zoneId);
 }
 ```
+
 * RewardVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
 * ロードには数秒以上かかることがあるので、早い段階で動画広告をロードしてください。
 * １つの動画の再生完了後に別の動画を見せる場合、再びロードを行う必要があります。
 
 ## 6. 動画リワード広告の表示
 以下は、動画リワード広告の表示に必要なコードです。動画のロードが完了されると`ShowAd()`の呼び出しが可能となります。
+
 ```
 using GNSAdSDK.Api;
 

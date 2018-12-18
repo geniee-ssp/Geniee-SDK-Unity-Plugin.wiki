@@ -129,6 +129,7 @@ public class AdFailedToLoadEventArgs : EventArgs
 
 ## 4. 動画リワード広告のロード
 以下は、動画リワード広告のロードに必要なコードです。
+
 ```
 using GNSAdSDK.Api;
 
@@ -156,6 +157,7 @@ void LoadRewardVideoAd()
 
 ## 5. 動画リワード広告の表示
 以下は、動画リワード広告の表示に必要なコードです。動画のロードが完了されると`ShowAd()`の呼び出しが可能となります。
+
 ```
 using GNSAdSDK.Api;
 

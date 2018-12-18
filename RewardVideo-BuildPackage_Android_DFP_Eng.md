@@ -68,7 +68,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNAdSDK -->
-	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.1">
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:4.0.0">
 	<androidSdkPackageIds>
 	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	  </androidSdkPackageIds>
@@ -79,14 +79,14 @@ Please follow the build procedure below.
 	```
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
-	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.1.aar
+	* jp.co.geniee.gnadsdk.GNAdSDK-4.0.0.aar
 
 	
 5. Open `PlayServicesResolver>Editor>GNDependencies` and get the GNAdDFPRewardMediationAdapter by writing:
 
 	```
     <!-- GNAdDFPRewardMediationAdapter -->
-    <androidPackage spec="jp.co.geniee.gnaddfprewardmediationadapter:GNAdDFPRewardMediationAdapter:1.1.0">
+    <androidPackage spec="jp.co.geniee.gnaddfprewardmediationadapter:GNAdDFPRewardMediationAdapter:4.0.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -98,7 +98,7 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
-	* jp.co.geniee.gnaddfprewardmediationadapter. GNAdDFPRewardMediationAdapter-1.1.0.aar
+	* jp.co.geniee.gnaddfprewardmediationadapter. GNAdDFPRewardMediationAdapter-4.0.0.0.aar
 
 
 6. Open `PlayServicesResolver>Editor>GNDependencies` and install` GNSRewardAdapter` by adding the following. Depending on the ad network to be acquired, change the description.
@@ -107,7 +107,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNSRewardAdapter All ADNW-->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -115,7 +115,7 @@ Please follow the build procedure below.
         <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
         <repository>https://jitpack.io/</repository>
         <repository>http://fan-adn.github.io/nendSDK-Android-lib/library/</repository>
-        <repository>https://imobile-maio.github.io/maven/</repository>
+        <repository>https://imobile-maio.github.io/maven/<3.0.0/repository>
         <repository>https://adcolony.bintray.com/AdColony/</repository>
       </repositories>
     </androidPackage>
@@ -123,26 +123,26 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.3.0.aar
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-3.0.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-3.0.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
-	* com.adcolony.sdk-3.3.3.aar
-	* com.applovin.applovin-sdk-8.0.1.jar
+	* com.adcolony.sdk-3.3.5.aar
+	* com.applovin.applovin-sdk-8.1.0.jar
 	* com.evernote.android-job-1.2.0.aar
 	* com.github.vungle.vungle-android-sdk-6.2.5.aar
 	* com.google.code.gson.gson-2.7.jar
-	* com.maio.android-sdk-1.1.1.aar
+	* com.maio.android-sdk-1.1.6.aar
 	* com.squareup.okhttp3.logging-interceptor-3.7.0.jar
 	* com.squareup.okhttp3.okhttp-3.7.0.jar
 	* com.squareup.okio.okio-1.12.0.jar
@@ -150,14 +150,15 @@ Please follow the build procedure below.
 	* com.squareup.retrofit2.retrofit-2.2.0.jar
 	* com.tapjoy.tapjoy-android-sdk-11.12.2.aar
 	* com.tonyodev.fetch.fetch-1.1.5.aar
-	* com.unity3d.ads.unity-ads-2.2.0.aar
-	* net.nend.android.nend-sdk-4.0.4.aar
+	* com.unity3d.ads.unity-ads-2.3.0.aar
+	* net.nend.android.nend-sdk-5.0.2.aar
 	* net.vrallev.android.cat-1.0.5.aar
 	
 	Please add the library of the ad network to be used from `RewardVideo-Adnws-Android-SDK` to `Assets>Plugins>Android`.
 	
-	* MediaSDK\_ver\_2\_4\_0.jar
-	* AMoAd-5.2.1jar
+    - AMoAd-playable-1.0.0.jar
+    - MediaSDK\_ver\_2\_4\_0.jar
+
 	
 	※ For details on `RewardVideo-Adnws-Android-SDK`, please contact your sales representative.
 	
@@ -167,7 +168,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNSRewardAdapter Maio -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Maio:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Maio:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -180,7 +181,7 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Maio-3.0.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
@@ -193,7 +194,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNSRewardAdapter AppLovin -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AppLovin:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AppLovin:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -205,7 +206,7 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AppLovin-3.0.0.aar
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
@@ -217,7 +218,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNSRewardAdapter UnityAds -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-UnityAds:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-UnityAds:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -229,7 +230,7 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-UnityAds-3.0.0.aar
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
@@ -240,7 +241,7 @@ Please follow the build procedure below.
 
 	```
     <!-- GNSRewardAdapter AdColony -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -253,12 +254,12 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-AdColony-3.0.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
-	* com.adcolony.sdk-3.3.3.aar
+	* com.adcolony.sdk-3.3.5.aar
 	
 	</details>
 
@@ -266,7 +267,7 @@ Please follow the build procedure below.
 
 	```
     <!-- GNSRewardAdapter CAReward -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -278,7 +279,7 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-CAReward-3.0.0.aar
 	
 	Please add the library of the ad network to be used from `RewardVideo-Adnws-Android-SDK` to `Assets>Plugins>Android`.
 	
@@ -292,7 +293,7 @@ Please follow the build procedure below.
 
 	```
     <!-- GNSRewardAdapter Tapjoy -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Tapjoy:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Tapjoy:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -304,18 +305,18 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 	
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Tapjoy-3.0.0.aar
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
-	* com.tapjoy.tapjoy-android-sdk-11.12.2.aar		
+	* com.tapjoy.tapjoy-android-sdk-12.0.0.aar		
 	</details>
 
 	<details><summary>Implementation of Vungle</summary>
 
 	```
 	<!-- GNSRewardAdapter Vungle -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Vungle:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Vungle:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -328,13 +329,12 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Vungle-3.0.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
-	* com.evernote.android-job-1.2.0.aar
-	* com.github.vungle.vungle-android-sdk-6.2.5.aar
+	* com.github.vungle.vungle-android-sdk-6.3.17.aar
 	* com.google.code.gson.gson-2.7.jar
 	* com.squareup.okhttp3.logging-interceptor-3.7.0.jar
 	* com.squareup.okhttp3.okhttp-3.7.0.jar
@@ -350,7 +350,7 @@ Please follow the build procedure below.
 
 	```
     <!-- GNSRewardAdapter Nend -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -363,12 +363,12 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Nend-3.0.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
-	* net.nend.android.nend-sdk-4.0.4.aar
+	* net.nend.android.nend-sdk-5.0.2.aar
 
 	</details>
 
@@ -376,7 +376,7 @@ Please follow the build procedure below.
 
 	```
     <!-- GNSRewardAdapter Amoad -->
-    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Amoad:2.3.0">
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Amoad:3.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -388,12 +388,12 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-2.3.0.aar
+	* jp.co.geniee.gnsrewardadapter.GNSRewardAdapter-Amoad-3.0.0.aar
 
 	
 	Please add the library of the ad network to be used from `RewardVideo-Adnws-Android-SDK` to `Assets>Plugins>Android`.
 	
-	* AMoAd-5.2.1jar
+	- AMoAd-playable-1.0.0.jar
 	 
 	※ For details on `RewardVideo-Adnws-Android-SDK`, please contact your sales representative.
 
@@ -409,36 +409,35 @@ Please add SDK below `Assets>Plugins>Android` directory.
 	
 * GNAdSDK-X.X.X.jar
 * GNAdDFPRewardMediationAdapter-X.X.X.jar
-* GNSRewardAdapter-AdColony-2.3.0.jar
-* GNSRewardAdapter-Amoad-2.3.0.jar
-* GNSRewardAdapter-AppLovin-2.3.0.jar
-* GNSRewardAdapter-CAReward-2.3.0.jar
-* GNSRewardAdapter-Maio-2.3.0.jar
-* GNSRewardAdapter-Nend-2.3.0.jar
-* GNSRewardAdapter-Tapjoy-2.3.0.jar
-* GNSRewardAdapter-UnityAds-2.3.0.jar
-* GNSRewardAdapter-Vungle-2.3.0.jar
+* GNSRewardAdapter-AdColony-3.0.0.jar
+* GNSRewardAdapter-Amoad-3.0.0.jar
+* GNSRewardAdapter-AppLovin-3.0.0.jar
+* GNSRewardAdapter-CAReward-3.0.0.jar
+* GNSRewardAdapter-Maio-3.0.0.jar
+* GNSRewardAdapter-Nend-3.0.0.jar
+* GNSRewardAdapter-Tapjoy-3.0.0.jar
+* GNSRewardAdapter-UnityAds-3.0.0.jar
+* GNSRewardAdapter-Vungle-3.0.0.jar
 	
 Please add the library of the ad network to be used from `RewardVideo-Adnws-Android-SDK` to `Assets>Plugins>Android`.
-	
-* AMoAd-5.2.1.jar
+
+* AMoAd-playable-1.0.0.jar
 * MediaSDK\_ver\_2\_4\_0.jar
 * VNG-moat-mobile-app-kit-2.2.0.jar
-* android-job-1.2.0.jar
-* applovin-sdk-8.0.1.jar
+* applovin-sdk-8.1.0.jar
 * cat-1.0.5.jar
 * converter-gson-2.2.0.jar
 * fetch-1.1.5.jar
 * gson-2.7.jar
 * logging-interceptor-3.7.0.jar
-* maio-1.1.1.aar
-* nend-sdk-4.0.4.aar
+* maio-1.1.6.aar
+* nend-sdk-5.0.2.aar
 * okhttp-3.7.0.jar
 * okio-1.12.0.jar
 * retrofit-2.2.0.jar
-* tapjoyconnectlibrary-11.12.2.jar
-* unity-ads-2.2.1.aar
-* vungle-android-sdk-6.2.5.jar
+* tapjoyconnectlibrary-12.0.0.jar
+* unity-ads-2.3.0.aar
+* vungle-android-sdk-6.3.17.jar
 	
 ※ For details on `RewardVideo-Adnws-Android-SDK`, please contact your sales representative.
 	
@@ -476,6 +475,22 @@ Please add Activity below.
 ### Add various ad networks
 
 Add the following depending on the added ad network.
+
+### applovin
+```
+ <!-- AppLovin -->
+ <meta-data
+     android:name="applovin.sdk.key"
+     android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
+```
+
+* Please add AppLovinSDK key to android: value.
+    * Name:  applovin.sdk.key
+    * Please check with your sales representative for `Applovin key`.
+
+
+
+<details><summary>Manual introduction procedure here</summary>
 
 ### adcolony
 ```
@@ -543,65 +558,27 @@ Describe the permissions that the SDK uses in the manifest file.
 (Please add only those without description.)
 
 ```
-<!--Vungle Required Permissions-->
+<!--Required Permissions-->
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-<uses-permission android:name="android.permission.WAKE_LOCK" />
-```
 
-```
- <!-- Vungle -->
- <activity
+<!--Optional Permissions-->
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+<!--Vungle Activities-->
+<activity
  android:name="com.vungle.warren.ui.VungleActivity"
  android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
  android:launchMode="singleTop"
+ android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+<activity
+ android:name="com.vungle.warren.ui.VungleFlexViewActivity"
+ android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
+ android:hardwareAccelerated="true"
+ android:launchMode="singleTop"
  android:theme="@android:style/Theme.Translucent.NoTitleBar" />
- 	
- <!-- android-job -->
- <service
- android:name="com.evernote.android.job.v21.PlatformJobService"
- android:exported="false"
- android:permission="android.permission.BIND_JOB_SERVICE" />
- <service
- android:name="com.evernote.android.job.v14.PlatformAlarmService"
- android:exported="false"
- android:permission="android.permission.BIND_JOB_SERVICE" />
- <service
- android:name="com.evernote.android.job.v14.PlatformAlarmServiceExact"
- android:exported="false" />
- <receiver
- android:name="com.evernote.android.job.v14.PlatformAlarmReceiver"
- android:exported="false" >
- <intent-filter>
-     <!-- Keep the filter for legacy intents -->
-     <action android:name="com.evernote.android.job.v14.RUN_JOB" />
-     <action android:name="net.vrallev.android.job.v14.RUN_JOB" />
- </intent-filter>
- </receiver>
- <receiver
- android:name="com.evernote.android.job.JobBootReceiver"
- android:exported="false" >
- <intent-filter>
-     <action android:name="android.intent.action.BOOT_COMPLETED" />
-     <action android:name="android.intent.action.QUICKBOOT_POWERON" />
-     <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
-     <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
- </intent-filter>
- </receiver>
- <service
- android:name="com.evernote.android.job.gcm.PlatformGcmService"
- android:enabled="true"
- tools:replace="android:enabled">
- <intent-filter>
-     <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY" />
- </intent-filter>
- </service>
- <service
- android:name="com.evernote.android.job.JobRescheduleService"
- android:exported="false"
- android:permission="android.permission.BIND_JOB_SERVICE" />
 ```
 
 ### AMoAd
@@ -609,7 +586,7 @@ Describe the permissions that the SDK uses in the manifest file.
  <!-- Amoad -->
  <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
 ```
-
+</details>
 
 ## 3. Build procedure
 1. Select File -> Build Settings from the menu bar.

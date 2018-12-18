@@ -47,7 +47,7 @@
 
 	```
 	<!-- GNAdSDK -->
-	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.2.1">
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:4.0.0">
 	<androidSdkPackageIds>
 	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	  </androidSdkPackageIds>
@@ -62,13 +62,13 @@
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
-	* jp.co.geniee.gnadsdk.GNAdSDK-3.2.1.aar
+	* jp.co.geniee.gnadsdk.GNAdSDK-4.0.0.aar
 	
 5. `PlayServicesResolver>Editor>GNDependencies` を開き、`GNAdDFPRewardMediationAdapter`を取得するために、以下を記述します。
 
 	```
     <!-- GNAdDFPBannerMediationAdapter -->
-    <androidPackage spec="jp.co.geniee.gnaddfpbannermediationadapter: GNAdDFPBannerMediationAdapter:1.0.0">
+    <androidPackage spec="jp.co.geniee.gnaddfpbannermediationadapter: GNAdDFPBannerMediationAdapter:4.0.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
@@ -80,7 +80,7 @@
 	
 	使用するGeniee SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
-	* jp.co.geniee.gnaddfpbannermediationadapter. GNAdDFPBannerMediationAdapter-1.0.0.aar
+	* jp.co.geniee.gnaddfpbannermediationadapter. GNAdDFPBannerMediationAdapter-4.0.0.0.aar
 
 
 ### 手動でライブラリを導入する(非推奨)
@@ -91,12 +91,16 @@
 
 以下SDKをAssets > Plugins > Android 直下に追加してください。
 
-* GNAdSDK-X.X.X.jar
-* GNAdDFPRewardMediationAdapter-1.0.0.jar
+* GNAdSDK-4.0.0.jar
+* GNAdDFPRewardMediationAdapter-4.0.0.0.jar
 
 </details>
 
 ## 2. AndroidManifest.xmlの編集
+
+`Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。
+
+<details><summary>手動導入手順はこちら</summary>
 
 Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
 
@@ -116,6 +120,8 @@ Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
 <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
 ```
+
+</details>
 
 ## 3. ビルド手順
 1. メニューバーの File -> Build Settings の順に選択します。
