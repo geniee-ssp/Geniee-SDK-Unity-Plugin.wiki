@@ -87,7 +87,7 @@
 
 	```
 	<!-- GNSFullscreenInterstitialAdapter All ADNW-->
-    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter:1.0.0">
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter:1.0.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
       </androidSdkPackageIds>
