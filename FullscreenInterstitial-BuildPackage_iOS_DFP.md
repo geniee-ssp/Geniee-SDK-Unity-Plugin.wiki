@@ -33,7 +33,7 @@
 
     <iosPod name="Geniee-iOS-SDK" />
     
-    <iosPod name="Geniee-DFP-Fullscreen-Mediation-Adapter" version="~> 1.0.0" />
+    <iosPod name="Geniee-DFP-Mediation-FullscreenInterstitial-Adapter" />
 
   </iosPods>
 
