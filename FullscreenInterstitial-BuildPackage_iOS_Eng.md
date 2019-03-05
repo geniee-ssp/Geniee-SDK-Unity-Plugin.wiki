@@ -90,6 +90,8 @@ If you want to use the AppLovin only, please add the following to the Info.plist
 #### Enable Modules (C and Objective-C)
 Please set to YES.
 
+### introduction in Cocoapods will be more.
+* Because Imobile not support cocapod, please refer to the introduction in the manual below.
 
 ### 4. introduced manually (not recommended)
 
