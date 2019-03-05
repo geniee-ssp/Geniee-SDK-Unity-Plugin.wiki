@@ -23,6 +23,12 @@
     <iosPod name="NendSDK_iOS" version="~> 5.0.2" />
 
     <iosPod name="ZucksAdNetworkSDK"/>
+    
+    <iosPod name="TapjoySDK" version="~> 12.0.0" />   
+        
+    <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
+        
+    <iosPod name="UnityAds" version="~> 2.3.0" />  
 
     <iosPod name="Geniee-iOS-SDK" />
 
@@ -55,6 +61,18 @@ https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/fullscreenMediation
 * Zucksの場合
     * GNSAdapterZucksFullscreenInterstitialAd.h
     * GNSAdapterZucksFullscreenInterstitialAd.m
+* UnityAdsの場合
+    * GNSAdapterUnityAdsFullscreenInterstitialAd.h
+    * GNSAdapterUnityAdsFullscreenInterstitialAd.m
+* Vungleの場合
+    * GNSAdapterVungleFullscreenInterstitialAd.h
+    * GNSAdapterVungleFullscreenInterstitialAd.m
+* Tapjoyの場合
+    * GNSAdapterTapjoyFullscreenInterstitialAd.h
+    * GNSAdapterTapjoyFullscreenInterstitialAd.m
+* Imobileの場合
+    * GNSAdapterImobileFullscreenInterstitialAd.h
+    * GNSAdapterImobileFullscreenInterstitialAd.m
 
 すべてを有効にするにはrewardMediationディレクトリをプロジェクト直下にドラッグ・アンド・ドロップして追加してください。
 
