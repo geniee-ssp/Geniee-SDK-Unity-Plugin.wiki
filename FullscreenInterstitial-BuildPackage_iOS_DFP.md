@@ -30,6 +30,12 @@
     <iosPod name="NendSDK_iOS" version="~> 5.0.2" />
 
     <iosPod name="ZucksAdNetworkSDK"/>
+    
+    <iosPod name="TapjoySDK" version="~> 12.0.0" />   
+        
+    <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
+        
+    <iosPod name="UnityAds" version="~> 2.3.0" /> 
 
     <iosPod name="Geniee-iOS-SDK" />
     
@@ -66,7 +72,21 @@ Adapterは下記uriから取得してください。
 * Zucksの場合
     * GNSAdapterZucksFullscreenInterstitialAd.h
     * GNSAdapterZucksFullscreenInterstitialAd.m
+* Tapjoyの場合
+    * GNSAdapterTapjoyFullscreenInterstitialAd.h
+    * GNSAdapterTapjoyFullscreenInterstitialAd.m
+* UnityAdsの場合
+    * GNSAdapterUnityAdsFullscreenInterstitialAd.h
+    * GNSAdapterUnityAdsFullscreenInterstitialAd.m
+* Vungleの場合
+    * GNSAdapterVungleFullscreenInterstitialAd.h
+    * GNSAdapterVungleFullscreenInterstitialAd.m
+* Imobileの場合
+    * GNSAdapterImobileFullscreenInterstitialAd.h
+    * GNSAdapterImobileFullscreenInterstitialAd.m
 
+    
+    
 すべてを有効にするにはfullscreenMediationディレクトリをプロジェクト直下にドラッグ・アンド・ドロップして追加してください。
 
 ### 2-1. Info.plist 編集 (AppLovinを使用する場合のみ)
@@ -91,6 +111,9 @@ YESに設定してください。
     * Pods-Unity-iPhone.releaseforprofiling
     * Pods-Unity-iPhone.releaseforrunning.xcconfig
     * Pods-Unity-iPhone.debug.xcconfig
+
+### Cocoapodsでの導入は以上になります。
+* ImobileはCocoapods未対応となっておりますので、導入は下記の手動で導入を参照ください。
 
 ### 5.手動で導入する（非推奨）
 1. 手動導入手順を実施するには、まず全画面インタースティシャルの手動導入手順を参照して、手動導入を実施してください。
