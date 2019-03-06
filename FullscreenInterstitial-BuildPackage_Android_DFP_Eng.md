@@ -67,7 +67,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNAdSDK -->
-	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:4.0.0">
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:5.1.0">
 	<androidSdkPackageIds>
 	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
 	  </androidSdkPackageIds>
@@ -78,27 +78,27 @@ Please follow the build procedure below.
 	```
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
-	* jp.co.geniee.gnadsdk.GNAdSDK-4.0.0.aar
+	* jp.co.geniee.gnadsdk.GNAdSDK-5.1.0.aar
 
 	
 5. Open `PlayServicesResolver>Editor>GNDependencies` and get the GNAdDFPFullscreenInterstitialMediationAdapter by writing:
 
 	```
     <!-- GNAdDFPFullscreenInterstitialMediationAdapter -->
-    <androidPackage spec="jp.co.geniee.gnaddfpfullscreeninterstitialmediationadapter:GNAdDFPFullscreenInterstitialMediationAdapter:4.0.0.0">
-    <androidSdkPackageIds>
-        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
-      </androidSdkPackageIds>
-      <repositories>
-        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
-      </repositories>
+    <androidPackage spec="jp.co.geniee.gnaddfpfullscreeninterstitialmediationadapter:GNAdDFPFullscreenInterstitialMediationAdapter:5.1.0.0">
+        <androidSdkPackageIds>
+            <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+        </androidSdkPackageIds>
+        <repositories>
+            <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+        </repositories>
     </androidPackage>
 
 	```
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 
-	* jp.co.geniee.gnaddfpfullscreeninterstitialmediationadapter. GNAdDFPFullscreenInterstitialMediationAdapter-4.0.0.0.aar
+	* jp.co.geniee.gnaddfpfullscreeninterstitialmediationadapter. GNAdDFPFullscreenInterstitialMediationAdapter-5.1.0.0.aar
 
 
 6. Open `PlayServicesResolver>Editor>GNDependencies` and install` GNSFullscreenInterstitialAdapter ` by adding the following. Depending on the ad network to be acquired, change the description.
@@ -107,28 +107,33 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNSFullscreenInterstitialAdapter All ADNW-->
-    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter:1.0.0">
-    <androidSdkPackageIds>
-        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
-      </androidSdkPackageIds>
-      <repositories>
-        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
-        <repository>https://jitpack.io/</repository>
-        <repository>http://fan-adn.github.io/nendSDK-Android-lib/library/</repository>
-        <repository>https://imobile-maio.github.io/maven/</repository>
-        <repository>https://github.com/zucks/ZucksAdNetworkSDK-Maven/raw/master/</repository>
-      </repositories>
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter:2.0.0">
+        <androidSdkPackageIds>
+            <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+        </androidSdkPackageIds>
+        <repositories>
+            <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+            <repository>https://jitpack.io/</repository>
+            <repository>http://fan-adn.github.io/nendSDK-Android-lib/library/</repository>
+            <repository>https://imobile-maio.github.io/maven/</repository>
+            <repository>https://github.com/zucks/ZucksAdNetworkSDK-Maven/raw/master/</repository>
+            <repository>https://jitpack.io/</repository>    
+        </repositories>
     </androidPackage>
     	
     ```
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-1.0.0.aar
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-AppLovin-1.0.0.aar
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Maio-1.0.0.aar
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Nend-1.0.0.aar
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Zucks-1.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-2.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-AppLovin-2.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Maio-2.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Nend-2.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Zucks-2.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Tapjoy-2.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-UnityAds-2.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Vungle-2.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Imobile-2.0.0.aarnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Zucks-1.0.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
@@ -137,6 +142,9 @@ Please follow the build procedure below.
 	* com.applovin.applovin-sdk-8.1.0.jar
 	* com.maio.android-sdk-1.1.6.aar
 	* net.nend.android.nend-sdk-5.0.2.aar
+	* com.tapjoy.tapjoy-android-sdk-12.0.0.aar
+	* com.unity3d.ads.unity-ads-2.3.0.aar
+	* com.github.vungle.vungle-android-sdk-6.3.17.aar
 	
 	
 	</details>
@@ -145,7 +153,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNSFullscreenInterstitialAdapter Maio -->
-    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Maio:1.0.0">
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Maio:2.0.0">
         <androidSdkPackageIds>
             <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
         </androidSdkPackageIds>
@@ -158,7 +166,7 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Maio-1.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Maio-2.0.0.aar
 
 
 
@@ -172,7 +180,7 @@ Please follow the build procedure below.
 
 	```
 	<!-- GNSFullscreenInterstitialAdapter AppLovin -->    
-    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-AppLovin:1.0.0">
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-AppLovin:2.0.0">
         <androidSdkPackageIds>
             <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
         </androidSdkPackageIds>
@@ -185,7 +193,7 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-AppLovin-1.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-AppLovin-2.0.0.aar
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
 	
@@ -197,7 +205,7 @@ Please follow the build procedure below.
 
 	```
    <!-- GNSFullscreenInterstitialAdapter Nend -->    
-    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Nend:1.0.0">
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Nend:2.0.0">
         <androidSdkPackageIds>
             <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
         </androidSdkPackageIds>
@@ -210,7 +218,7 @@ Please follow the build procedure below.
 	
 	Please make sure that the Geniee SDK file to be used has the following library created under `Assets>Plugins>Android`.
 		
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Nend-1.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Nend-2.0.0.aar
 
 
 	Please confirm that the following network is created under `Assets>Plugins>Android` for the ad network SDK file to be used.
@@ -223,7 +231,7 @@ Please follow the build procedure below.
 
 	```
     <!-- GNSFullscreenInterstitialAdapter Zucks -->    
-    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Zucks:1.0.0">
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Zucks:2.0.0">
         <androidSdkPackageIds>
             <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
         </androidSdkPackageIds>
@@ -237,7 +245,7 @@ Please follow the build procedure below.
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 		
-	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Zucks-1.0.0.aar
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Zucks-2.0.0.aar
 
 
 	使用するアドネットワークSDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
@@ -245,6 +253,104 @@ Please follow the build procedure below.
 	* net.zucks.zucks-ad-network-sdk-4.6.1.jar
 
 	</details>
+	
+	<details><summary>Tapjoyを導入する場合</summary>
+
+	```
+    <!-- GNSFullscreenInterstitialAdapter Tapjoy -->    
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Tapjoy:2.0.0">
+    <androidSdkPackageIds>
+        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+    </androidSdkPackageIds>
+    <repositories>
+        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+    </repositories>
+    </androidPackage>
+    
+	```
+	
+	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
+		
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Tapjoy-2.0.0.aar
+	
+	* com.tapjoy.tapjoy-android-sdk-12.0.0.aar
+
+	</details>
+	
+	<details><summary>UnityAdsを導入する場合</summary>
+
+	```
+    <!-- GNSFullscreenInterstitialAdapter UnityAds -->    
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-UnityAds:2.0.0">
+    <androidSdkPackageIds>
+        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+    </androidSdkPackageIds>
+    <repositories>
+        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+    </repositories>
+    </androidPackage>
+    
+	```
+	
+	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
+		
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-UnityAds-2.0.0.aar
+	
+	* com.unity3d.ads.unity-ads-2.3.0.aar
+
+	</details>
+	
+	<details><summary>Vungleを導入する場合</summary>
+
+	```
+    <!-- GNSFullscreenInterstitialAdapter Vungle -->    
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Vungle:2.0.0">
+    <androidSdkPackageIds>
+        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+    </androidSdkPackageIds>
+    <repositories>
+        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+        <repository>https://jitpack.io/</repository>
+    </repositories>
+    </androidPackage>
+    
+	```
+	
+	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
+		
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Vungle-2.0.0.aar
+	
+	* com.github.vungle.vungle-android-sdk-6.3.17.aar
+
+	</details>
+	
+	<details><summary>Imobileを導入する場合</summary>
+
+	```
+    <!-- GNSFullscreenInterstitialAdapter Imobile -->    
+    <androidPackage spec="jp.co.geniee.gnsfullscreeninterstitialadapter:GNSFullscreenInterstitialAdapter-Imobile:2.0.0">
+    <androidSdkPackageIds>
+        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+    </androidSdkPackageIds>
+    <repositories>
+        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+    </repositories>
+    </androidPackage> 
+    
+	```
+	
+	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
+		
+	* jp.co.geniee.gnsfullscreeninterstitialadapter.GNSFullscreenInterstitialAdapter-Imobile-2.0.0.aar
+	
+	`FullscreenInterstitial-Adnws-Android-SDK`から使用するアドネットワークのライブラリを Assets > Plugins > Android 直下に追加してください。
+	
+	* imobileSdkAds_2.0.20
+
+	※ `FullscreenInterstitial-Adnws-Android-SDK`については、営業担当者にご確認ください。
+
+	</details>
+
 
 ### Manually installing libraries
 
@@ -255,10 +361,14 @@ If you followed the `Introducing libraries with Maven` procedure, you do not nee
 Please add SDK below `Assets>Plugins>Android` directory.
 	
 * GNAdSDK-X.X.X.jar
-* GNSFullscreenInterstitialAdapter-AppLovin-1.0.0.jar
-* GNSFullscreenInterstitialAdapter-Zucks-1.0.0.jar
-* GNSFullscreenInterstitialAdapter-Nend-1.0.0.jar
-* GNSFullscreenInterstitialAdapter-Maio-1.0.0.jar
+* GNSFullscreenInterstitialAdapter-AppLovin-2.0.0.jar
+* GNSFullscreenInterstitialAdapter-Zucks-2.0.0.jar
+* GNSFullscreenInterstitialAdapter-Nend-2.0.0.jar
+* GNSFullscreenInterstitialAdapter-Maio-2.0.0.jar
+* GNSFullscreenInterstitialAdapter-UnityAds-2.0.0.jar
+* GNSFullscreenInterstitialAdapter-Tapjoy-2.0.0.jar
+* GNSFullscreenInterstitialAdapter-Vungle-2.0.0.jar
+* GNSFullscreenInterstitialAdapter-Imobile-2.0.0.jar
 	
 Please add the library of the ad network to be used from `FullscreenInterstitial-Adnws-Android-SDK` to `Assets>Plugins>Android`.
 	
@@ -266,6 +376,10 @@ Please add the library of the ad network to be used from `FullscreenInterstitial
 * maio-1.1.6.aar
 * nend-sdk-5.0.2.aar
 * ZucksAdNetworkSDK-4.6.1.jar
+* tapjoyconnectlibrary-12.0.0.jar
+* vungle-android-sdk-6.3.17.jar
+* unity-ads-2.3.0.aar
+* imobileSdkAds_2.0.20.jar
 	
 ※ For details on `FullscreenInterstitial-Adnws-Android-SDK`, please contact your sales representative.
 
@@ -291,6 +405,55 @@ Add the following depending on the added ad network.
 * Please add AppLovinSDK key to android: value.
     * Name:  applovin.sdk.key
     * Please check with your sales representative for `Applovin key`.
+
+    
+### tapjoy
+
+```
+<!-- Tapjoy -->
+<activity
+    android:name="com.tapjoy.TJAdUnitActivity"
+    android:configChanges="orientation|keyboardHidden|screenSize"
+    android:hardwareAccelerated="true"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
+<activity
+    android:name="com.tapjoy.mraid.view.ActionHandler"
+    android:configChanges="orientation|keyboardHidden|screenSize" />
+<activity
+    android:name="com.tapjoy.mraid.view.Browser"
+    android:configChanges="orientation|keyboardHidden|screenSize" />
+<activity
+    android:name="com.tapjoy.TJContentActivity"
+    android:configChanges="orientation|keyboardHidden|screenSize"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar"
+    android:hardwareAccelerated="true" />
+```    
+
+### vungle
+
+```
+ <!--Vungle Activities-->
+  <activity
+   android:name="com.vungle.warren.ui.VungleActivity"
+   android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
+   android:launchMode="singleTop"
+   android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+  <activity
+   android:name="com.vungle.warren.ui.VungleFlexViewActivity"
+   android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
+   android:hardwareAccelerated="true"
+   android:launchMode="singleTop"
+   android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+   
+   <!--Vungle Required Permissions-->
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+ 
+  <!--Optional Permissions-->
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+```
+
 
 ## 3. Build procedure
 1. Select File -> Build Settings from the menu bar.
