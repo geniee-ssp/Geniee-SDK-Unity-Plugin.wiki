@@ -12,7 +12,7 @@
 
 ### 1. フレームワーク追加
 下記リンクから「iOS/Geniee-iOS-SDK-v.X.X.X.zip」、「iOS/FullscreenInterstitial-Adnws-SDK.zip」をダウンロードしてください。<br/>
-* [ライブラリダウンロード](URL)
+* [ライブラリダウンロード](https://drive.google.com/drive/folders/0B9krMgcWEKzoWkpFWVpKS3JMODg)
 </details>
 
 <br/>
@@ -30,6 +30,10 @@
 * Nend.framework
 * Maio.framework
 * ZucksSDK.framework
+* Tapjoy.embeddedframework
+* UnityAds.framework
+* VungleSDK.framework
+* ImobileSdkAds.framework
 
 
 ### 2. Libraries追加
@@ -103,4 +107,11 @@ YESに設定してください。
 * CoreMotion.framework
 * CoreTelephony.framework
 
+### Vungle
+* CFNetwork.frameworkk
+* libz.dylib or libz.tbd
+* libsqlite3.dylib or libsqlite3.tbd
+* MediaPlayer.frameworkk
+* StoreKit.framework
+* WebKit.framework (Set to Optional)
 

@@ -12,7 +12,7 @@ Please follow the procedure below to create it.
 
 ### 1. Added framework
 Please download "iOS/Geniee-iOS-SDK-v.X.X.X.zip","iOS/RewardVideo-Adnws-SDK.zip" from the link below.<br>
-* [Library Download](URL)
+* [Library Download](https://drive.google.com/drive/folders/0B9krMgcWEKzoWkpFWVpKS3JMODg)
 </details>
 
 <br/>
@@ -30,6 +30,11 @@ Please add by dragging and dropping the framework of the ad network to be introd
 * Nend.framework
 * Maio.framework
 * ZucksSDK.framework
+* Tapjoy.embeddedframework
+* UnityAds.framework
+* VungleSDK.framework
+* ImobileSdkAds.framework
+
 
 ### 2. Add Libraries
 Please add the following to the Libraries folder.（In Geniee-iOS-SDK-v.X.X.X -> GenieeAdsSDK -> libs）
@@ -107,3 +112,10 @@ Please add the following according to the ad network to be introduced.
 * CoreTelephony.framework
 
 
+### Vungle
+* CFNetwork.frameworkk
+* libz.dylib or libz.tbd
+* libsqlite3.dylib or libsqlite3.tbd
+* MediaPlayer.frameworkk
+* StoreKit.framework
+* WebKit.framework (Set to Optional)
