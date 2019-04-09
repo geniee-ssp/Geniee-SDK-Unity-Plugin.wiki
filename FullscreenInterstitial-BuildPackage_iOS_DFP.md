@@ -103,14 +103,20 @@ AppLovinを使用する場合のみ、Info.plist (Open as > Source Code) に下�
 #### Enable Modules(C and Objective-C)
 YESに設定してください。
 
-### 4.GoogleMobileAdsの競合を解消する
-1. xcodeプロジェクトの以下ファイルから```-framework "GoogleMobileAds"```を削除する
+### 4.Info.plistの更新
+GoogleMobileAdsを導入する場合、Info.plistにadmobかGoogle Ad Managerの以下のいずれかの情報を記載しなければ、アプリがクラッシュします。
 
-* Pods
-    * Pods-Unity-iPhone.release.xcconfig
-    * Pods-Unity-iPhone.releaseforprofiling
-    * Pods-Unity-iPhone.releaseforrunning.xcconfig
-    * Pods-Unity-iPhone.debug.xcconfig
+- admobの情報  
+```
+<key>GADApplicationIdentifier</key>
+<string>ca-app-pub-################~##########</string>
+```
+
+- Google Ad Managerの情報  
+```
+<key>GADIsAdManagerApp</key>
+<true/>
+```
 
 ### Cocoapodsでの導入は以上になります。
 * ImobileはCocoapods未対応となっておりますので、導入は下記の手動で導入を参照ください。
